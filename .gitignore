@@ -1,0 +1,47 @@
+# Upstream tutorial repository (kept clean separately for `git pull`)
+ai-engineering-from-scratch/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Node.js / TypeScript
+node_modules/
+dist/
+.pnpm-store/
+
+# Rust
+target/
+
+# Large datasets & model weights
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.gguf
+*.bin
+*.ckpt
+data/raw/
+models/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Optional: uncomment if you want to keep local agent instructions private
+# AGENTS.md
